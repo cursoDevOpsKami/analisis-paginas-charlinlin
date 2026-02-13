@@ -1,0 +1,65 @@
+Website 1 - Wikipedia
+Name:   wikipedia.org
+Address: 185.15.58.224
+Ports:
+
+Connection to wikipedia.org (185.15.58.224) 80 port [tcp/http] succeeded! - Port 80 Open
+Connection to wikipedia.org (185.15.58.224) 443 port [tcp/https] succeeded! - Port 443 Open
+Port 22 - Closed
+Port 25 - Closed
+Port 53 - Closed
+
+Website 2 - AliExpress.com
+
+Name:   aliexpress.com
+Address: 47.246.173.237
+Ports:
+Connection to aliexpress.com (47.246.173.30) 80 port [tcp/http] succeeded! - Port 80 Open
+Connection to aliexpress.com (47.246.173.237) 443 port [tcp/https] succeeded! - Port 443 Open
+Port 22 - Closed
+Port 25 - Closed
+Port 53 - Closed
+
+Website 3 - nasa.gov
+
+Name:   nasa.gov
+Address: 192.0.66.108
+
+Ports:
+Connection to nasa.gov (192.0.66.108) 80 port [tcp/http] succeeded! - Port 80 Open
+Connection to nasa.gov (192.0.66.108) 443 port [tcp/https] succeeded! - Port 443 Open
+Port 22 - Closed
+Port 25 - Closed
+Port 53 - Closed
+
+Website 4 - kubernetes.io
+
+Name:   kubernetes.io
+Address: 15.197.167.90  
+          3.33.186.135
+Ports:
+
+Connection to kubernetes.io (15.197.167.90) 443 port [tcp/https] succeeded! - Port 443 Open
+Connection to kubernetes.io (15.197.167.90) 80 port [tcp/http] succeeded! Port 80 Open
+
+Port 22 - Closed
+Port 25 - Closed
+Port 53 - Closed
+
+Website 5 - amazon.es
+
+Name:   amazon.es
+Address: 3.444.238.189
+Name:   amazon.es
+Address: 3.255.345.48
+Name:   amazon.es
+Address: 3.253.111.8
+
+Ports
+
+Connection to amazon.es (3.253.182.49) 80 port [tcp/http] succeeded! - Port 80 Open
+Connection to amazon.es (3.254.238.145) 443 port [tcp/https] succeeded! - Port 443 Open
+Connection to amazon.es (3.254.238.145) 22 port [tcp/https] succeeded!- Port 22 Open
+Port 25 - Closed
+Port 53 - Closed
+
