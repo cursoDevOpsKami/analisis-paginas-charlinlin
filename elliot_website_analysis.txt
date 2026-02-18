@@ -1,0 +1,52 @@
+Website 1:
+
+name: facebook.com
+ip: 31.13.83.36
+
+Ports:
+
+Port 80 - Open.
+Port 22 - Closed.
+Port 25 - Closed.
+Port 53 - Closed.
+Port 443 - Open.
+
+Website 2:
+
+name: instagram.com
+
+Port 80 - Open.
+Port 22 - Closed.
+Port 25 - Closed.
+Port 53 - Closed.
+Port 443 - Open.
+
+Website 3:
+
+name: chatgpt.com
+
+Port 80 - Open.
+Port 22 - Closed.
+Port 25 - Closed.
+Port 53 - Closed.
+Port 443 - Open.
+
+Website 4:
+
+name: pornhub.com
+
+Port 80 - Open.
+Port 22 - Open.
+Port 25 - Open.
+Port 53 - Open.
+Port 443 - Open.
+
+Website 5:
+
+name: reddit.com
+
+Port 80 - Open.
+Port 22 - Closed.
+Port 25 - Closed.
+Port 53 - Closed.
+Port 443 - Open.
