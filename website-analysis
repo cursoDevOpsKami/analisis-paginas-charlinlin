@@ -59,7 +59,7 @@ Ports
 
 Connection to amazon.es (3.253.182.49) 80 port [tcp/http] succeeded! - Port 80 Open
 Connection to amazon.es (3.254.238.145) 443 port [tcp/https] succeeded! - Port 443 Open
-Connection to amazon.es (3.254.238.145) 22 port [tcp/https] succeeded!- Port 22 Open
+Port 22 - Closed
 Port 25 - Closed
 Port 53 - Closed
 
